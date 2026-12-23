@@ -21,3 +21,6 @@ G-koodi, mallit ja esikatselut tuotetaan pääosin omilla Python- ja Swift-gener
 
 ## Riippuvuudet
 Python 3 (numpy, pillow, pyserial, manifold3d STL-malleihin), Swift (macOS) osaan CAM- ja STL-generaattoreista.
+
+## Lisenssi
+[MIT](LICENSE)
