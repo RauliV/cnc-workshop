@@ -1,0 +1,8 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "",
+  "description": {"": "Kytkinproben paa v6: varsi, pidin, karki, tappi, kytkin kokoonpanona + STEP"},
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

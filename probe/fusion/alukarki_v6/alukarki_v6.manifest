@@ -1,0 +1,8 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "",
+  "description": {"": "Alumiinikarki v6 (kytkinprobe): pyorahdys, kaulus, varsi, 60 kartio, R0.5, STEP-vienti"},
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}
